@@ -19,17 +19,7 @@ I’m passionate about building **impactful tech solutions** using modern web te
 
 ---
 
-## 🚀 Projects
-- 🛡️ **Scam Guard**  
-  AI-based system that detects scam messages and engages scammers by simulating an elderly persona to waste their time.
 
-- 📄 **NASA Research Paper Summarizer**  
-  Tool that summarizes complex NASA research papers into concise, readable insights.
-
-- 🌐 **Portfolio Website**  
-  Personal website showcasing my projects, skills, and journey in tech.
-
----
 
 ## 🌐 Connect With Me
 - 🔗 **Portfolio:** https://vansh-baranwal.vercel.app  
