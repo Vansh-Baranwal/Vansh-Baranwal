@@ -2,7 +2,7 @@
 
 🎓 Undergraduate student at **BMS Institute of Technology**  
 🎓 Pursuing **BS Degree from IIT Patna**  
-🚀 Hackathon participant | **NASA Space Apps Challenge**
+🚀 3x National Hackathon Winner
 
 ---
 
